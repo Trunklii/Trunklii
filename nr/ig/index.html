@@ -21,12 +21,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   印刷した QR が指すページなので、この場所（/nr/ig/）は消さない・変えない。
 -->
 <style>
-  :root{--bg:#74362d;--ink:#f0ead8;--soft:rgba(240,234,216,.72)}
+  :root{--bg:#74362d;--ink:#f0ebd8;--soft:#f0ebd8}   /* 地・文字・ボタンはロゴ画像と同じ色（2026-12-01 大輔さん） */
   *{box-sizing:border-box}
   body{margin:0;min-height:100svh;background:var(--bg);color:var(--ink);font-family:"Yu Gothic","YuGothic","Hiragino Sans",sans-serif;display:flex;flex-direction:column;align-items:center}
   .hero{width:100%;max-width:520px;aspect-ratio:4/3;background:#000 url(../maison-nr-kasugai-hero-pc-13.jpg) center/cover no-repeat}
   main{width:100%;max-width:520px;padding:28px 24px 40px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
-  .logo{width:132px;height:auto}
+  .logo{width:132px;aspect-ratio:960/493;background:var(--ink);-webkit-mask:url(../../assets/nr-logo-white.png) center/contain no-repeat;mask:url(../../assets/nr-logo-white.png) center/contain no-repeat}
   .handle{margin:0;font-size:15px;letter-spacing:.04em;color:var(--soft)}
   .lead{margin:4px 0 8px;font-size:15px;line-height:1.9}
   .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:340px;padding:17px 20px;border-radius:999px;background:var(--ink);color:var(--bg);font-size:17px;font-weight:700;text-decoration:none;letter-spacing:.04em}
@@ -42,7 +42,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <div class="hero" role="img" aria-label="Maison nr. のスタジオ"></div>
 <main>
-  <img class="logo" src="../../assets/nr-logo-white.png" alt="Maison nr."/>
+  <div class="logo" role="img" aria-label="Maison nr."></div>
   <p class="handle">@maison_nr._</p>
   <p class="lead">七五三・お宮参り・バースデーの撮影の様子を<br/>Instagram でご覧いただけます。</p>
   <!-- 自動で移すと iPhone の Safari が「Instagram で開きますか？」と聞いて離脱が増えるので、押して開く形にする（2026-12-01 大輔さん）。
