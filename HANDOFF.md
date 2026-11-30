@@ -14,7 +14,7 @@
 |---|---|---|
 | `/nr/s/` | `/nr/`（UTM：sing_kasugai / print / nr_20261201_sing-kasugai-dec） | Sing 春日井 2026年12月号 |
 | `/nr/s/ig/` | `/nr/ig/`（同じ UTM ＋ utm_content=instagram）→ Instagram @maison_nr._ | Sing 春日井 2026年12月号 |
-| `/nr/ig/` | GA4 に記録してから Instagram @maison_nr._ へ移る中継ページ | 上の `/nr/s/ig/` から使う |
+| `/nr/ig/` | GA4 に記録し、「Instagram を開く」ボタンで @maison_nr._ へ（自動では移さない。iPhone の確認ダイアログを出さないため） | 上の `/nr/s/ig/` から使う |
 | `/nr/`・`/nr/?utm_…` | Maison nr. のトップ | Sing 春日井 2026年12月号（長い URL の版） |
 
 新しく印刷物の QR を作ったら、この表に足してください。

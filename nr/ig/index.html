@@ -16,14 +16,23 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!--
   Instagram へ送る中継ページ（2026-12-01 大輔さん「Sing 春日井の QR を HP と Instagram の両方に」）。
   紙・チラシの QR は instagram.com を直接指すと、どこから来たかが数えられない（Instagram は UTM を出さない）。
-  ここを一度通すと GA4 に「utm_* 付きで /nr/ig/ を開いた」が残り、そのあと Instagram に移る。
+  ここを一度通すと GA4 に「utm_* 付きで /nr/ig/ を開いた」が残る。ボタンを押して Instagram を開く（自動では移さない）。
   QR の例：https://trunklii.com/nr/ig/?utm_source=sing_kasugai&utm_medium=print&utm_campaign=nr_20261201_sing-kasugai-dec&utm_content=instagram
   印刷した QR が指すページなので、この場所（/nr/ig/）は消さない・変えない。
 -->
 <style>
-  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#1f1c18;color:#f0ead8;font-family:"Yu Gothic","YuGothic","Hiragino Sans",sans-serif;text-align:center}
-  a{color:#f0ead8}
-  p{margin:.4em 1em;font-size:15px;line-height:1.8}
+  :root{--bg:#1f1c18;--ink:#f0ead8;--soft:rgba(240,234,216,.72)}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100svh;background:var(--bg);color:var(--ink);font-family:"Yu Gothic","YuGothic","Hiragino Sans",sans-serif;display:flex;flex-direction:column;align-items:center}
+  .hero{width:100%;max-width:520px;aspect-ratio:4/3;background:#000 url(../maison-nr-kasugai-hero-pc-13.jpg) center/cover no-repeat}
+  main{width:100%;max-width:520px;padding:28px 24px 40px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+  .logo{width:132px;height:auto}
+  .handle{margin:0;font-size:15px;letter-spacing:.04em;color:var(--soft)}
+  .lead{margin:4px 0 8px;font-size:15px;line-height:1.9}
+  .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:340px;padding:17px 20px;border-radius:999px;background:var(--ink);color:var(--bg);font-size:17px;font-weight:700;text-decoration:none;letter-spacing:.04em}
+  .btn svg{width:22px;height:22px}
+  .sub{font-size:13px;color:var(--soft)}
+  .sub a{color:var(--soft)}
 </style>
 </head>
 <body>
@@ -31,19 +40,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P3H6H7NT"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
+<div class="hero" role="img" aria-label="Maison nr. のスタジオ"></div>
 <main>
-  <p>Maison nr. の Instagram へ移動します…</p>
-  <p><a id="go" href="https://www.instagram.com/maison_nr._/">移動しないときはこちら（@maison_nr._）</a></p>
+  <img class="logo" src="../../assets/nr-logo-white.png" alt="Maison nr."/>
+  <p class="handle">@maison_nr._</p>
+  <p class="lead">七五三・お宮参り・バースデーの撮影の様子を<br/>Instagram でご覧いただけます。</p>
+  <!-- 自動で移すと iPhone の Safari が「Instagram で開きますか？」と聞いて離脱が増えるので、押して開く形にする（2026-12-01 大輔さん）。
+       人が押したリンクなら Instagram アプリがそのまま開く -->
+  <a class="btn" href="https://www.instagram.com/maison_nr._/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Instagram を開く</a>
+  <p class="sub"><a href="/nr/">Maison nr. のホームページ</a></p>
 </main>
-<script>
-  // GA4 が開いた記録を送る時間を少し待ってから Instagram へ（待ちすぎないよう最長 1.2 秒）
-  (function(){
-    var url = document.getElementById('go').href, done = false;
-    function go(){ if (done) return; done = true; location.replace(url); }
-    window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({ event: 'ig_redirect', eventCallback: function(){ setTimeout(go, 300); }, eventTimeout: 1000 });
-    setTimeout(go, 1200);
-  })();
-</script>
 </body>
 </html>
