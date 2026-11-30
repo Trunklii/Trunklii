@@ -9087,7 +9087,7 @@ window.SITE_DATA = {
           "desc": "産着とカジュアル衣装の2着で。季節の生花とともに、生まれて間もない今の姿を残す記念撮影プラン。",
           "tag": "",
           "detail": {
-            "heroImage": "plan-omiyamairi-maison-nr-kasugai-01.jpg",
+            "heroImage": "plan-omiyamairi-maison-nr-kasugai-02.jpg",
             "tagline": "生まれて間もない今を、生花とともに。",
             "longDescription": "お宮参りは産着とカジュアル衣装の2着で。ソロ写真とご家族写真、季節の生花（5本）が含まれます。\n",
             "notes": "※土日祝は +¥5,500 となります。ハイシーズンの加算はありません。\n※所要時間は 2時間30分〜3時間 です。\n※オプションでカット数を追加した場合の合計は、メイン撮影のお子様が1人の場合は最大40cut、2人以上の場合は最大60cutまで撮影可能です。\n※表示価格はすべて税込です。"
@@ -9682,7 +9682,7 @@ window.SITE_DATA = {
                   "name": "お宮参り",
                   "en": "OMIYAMAIRI",
                   "price": 42000,
-                  "image": "plan-omiyamairi-maison-nr-kasugai-01.jpg",
+                  "image": "plan-omiyamairi-maison-nr-kasugai-02.jpg",
                   "includes": [
                     "データ 30枚",
                     "ソロ / 家族写真",
@@ -9771,7 +9771,7 @@ window.SITE_DATA = {
                   "name": "SMASH CAKE",
                   "en": "1ST BIRTHDAY",
                   "price": 42000,
-                  "image": "plan-birthday-maison-nr-kasugai-02.jpg",
+                  "image": "plan-birthday-maison-nr-kasugai-03.jpg",
                   "includes": [
                     "データ 30枚",
                     "ソロ / 家族写真",
@@ -9786,7 +9786,7 @@ window.SITE_DATA = {
                   "name": "CASUAL",
                   "en": "BIRTHDAY / 入園・入学",
                   "price": 39000,
-                  "image": "plan-birthday-maison-nr-kasugai-01.jpg",
+                  "image": "plan-birthday-maison-nr-kasugai-02.jpg",
                   "includes": [
                     "データ 30枚",
                     "ソロ / 家族写真",
