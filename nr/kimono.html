@@ -368,6 +368,13 @@ body,input,button,select,textarea,.flow-note,.cal-top-note,.res-top-notes,.filte
 .kim-item:focus-visible .kim-item-img{outline:2px solid var(--accent,#6e5a3a);outline-offset:2px}
 .kim-item-img.is-empty{display:flex;align-items:center;justify-content:center;font-family:var(--sans);font-size:.62rem;letter-spacing:.14em;color:var(--mid)}
 .kim-item-cap{display:none}
+/* 大人着物：全身＋柄の2枚1組と身長の目安（2026-11-30） */
+.kim-pair{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(.7rem,2vw,1.4rem);row-gap:.55rem;align-content:start}
+.kim-height{grid-column:1/-1;margin:0;display:flex;align-items:baseline;gap:.8em;font-family:var(--sans);font-size:.8rem;letter-spacing:.06em;color:var(--ink)}
+.kim-height-label{font-size:.68rem;letter-spacing:.1em;color:var(--mid)}
+.kim-height-val{font-variant-numeric:lining-nums tabular-nums}
+.kim-group-note{margin:0 0 1.6rem;font-size:.8rem;line-height:1.9;letter-spacing:.04em;color:var(--ink)}
+@media(min-width:721px) and (max-width:960px){.kim-list:has(.kim-pair){grid-template-columns:repeat(2,1fr)}}
 .kim-item-jp{font-family:var(--display);font-weight:400;font-size:.9rem;letter-spacing:.04em;color:var(--ink)}
 .kim-item-en{font-family:var(--sans);font-weight:400;font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mid)}
 .kim-group + .kim-group{margin-top:clamp(2.6rem,6vw,4.5rem)}
@@ -501,7 +508,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <span class="footer-copy" id="footer-copy"></span>
 </footer>
 
-<script src="../site-data.js?v=20261127a"></script>
+<script src="../site-data.js?v=20261130a"></script>
 <script>
 (function(){
   var KEY = location.pathname.indexOf('/nr/') !== -1 ? 'nr' : 'et';
@@ -527,7 +534,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   });
 })();
 </script>
-<script src="../patch-index.js?v=20261119a"></script>
+<script src="../patch-index.js?v=20261130a"></script>
 <script>
 // 予約する › 展開メニュー(TOPページと同仕様)
 function toggleHdrBook(e){

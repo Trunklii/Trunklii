@@ -134,6 +134,7 @@
       { key:'mairi-3b', sub:'3 Year Old Boy',   jp:'三歳男の子', group:'mairi', gender:'boy' },
       { key:'mairi-5b', sub:'5 Year Old Boy',   jp:'五歳男の子', group:'mairi', gender:'boy' },
       { key:'mama',         sub:'Rental Kimono for Mama', jp:'ママの着物',   group:'parents', gender:'' },
+      { key:'papa',         sub:'Rental Kimono for Papa', jp:'パパの着物',   group:'parents', gender:'' },
       { key:'parents-look', sub:'Styling',                jp:'着用イメージ', group:'parents', gender:'' }
     ];
     // 大人着物（ママの着物・着用イメージ）は nr. だけ（2026-11-17 大輔さん）
@@ -198,9 +199,14 @@
         + '</figure>';
       }
       // 寄り(柄のアップ)の写真があれば全身の隣に並べる（ママの着物・2026-11-19）
+      // 大人着物は2枚1組をまとめ、下に「適正な身長の目安」を出す（2026-11-30 大輔さん・表の身長±5cm）
       return items.map(function(it, i){
         var nm = it.name || (c.jp + ' ' + ('0' + (i+1)).slice(-2));
-        return fig(it.file || '', nm) + (it.detail ? fig(it.detail, nm + '（柄）') : '');
+        var figs = fig(it.file || '', nm) + (it.detail ? fig(it.detail, nm + '（柄）') : '');
+        if(!it.height) return figs;
+        return '<div class="kim-pair">' + figs
+          + '<p class="kim-height"><span class="kim-height-label">適正な身長の目安</span><span class="kim-height-val">' + it.height + '</span></p>'
+        + '</div>';
       }).join('');
     }
     function miniCardHtml(c){
@@ -260,8 +266,12 @@
             + '</section>';
           }).join('')
         : inCats.map(miniCardHtml).join('');
+      // 大人着物の一覧には身長の相談の案内を添える（2026-11-30 大輔さん）
+      var groupNote = (isFull && g.key === 'parents')
+        ? '<p class="kim-group-note">ご希望の着物とご家族の身長に関してはご予約後にご相談できます。</p>' : '';
       return '<div class="kim-group" data-group="' + g.key + '">'
         + '<div class="kim-group-head"><span class="kim-group-en">' + g.en + '</span><h3 class="kim-group-jp">' + g.label + '</h3></div>'
+        + groupNote
         + (isFull ? cards : '<div class="kim-group-cards">' + cards + '</div>')
       + '</div>';
     }).join('');
