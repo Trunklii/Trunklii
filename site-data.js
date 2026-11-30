@@ -8016,39 +8016,92 @@ window.SITE_DATA = {
             "category": "10y-girl"
           },
           {
-            "file": "kimono-adult-mama-maison-nr-kasugai-01.jpg",
-            "name": "ママ着物 若草色",
-            "desc": "若草色",
+            "file": "kimono-adult-mama-maison-nr-kasugai-07.jpg",
+            "name": "ママ着物 象牙色",
+            "desc": "象牙色",
             "category": "mama",
-            "detail": "kimono-adult-mama-detail-maison-nr-kasugai-01.jpg"
+            "detail": "kimono-adult-mama-detail-maison-nr-kasugai-07.jpg",
+            "height": "136〜146cm"
           },
           {
-            "file": "kimono-adult-mama-maison-nr-kasugai-02.jpg",
-            "name": "ママ着物 白練",
-            "desc": "白練",
+            "file": "kimono-adult-mama-maison-nr-kasugai-06.jpg",
+            "name": "ママ着物 鶯色",
+            "desc": "鶯色",
             "category": "mama",
-            "detail": "kimono-adult-mama-detail-maison-nr-kasugai-02.jpg"
+            "detail": "kimono-adult-mama-detail-maison-nr-kasugai-06.jpg",
+            "height": "145〜155cm"
           },
           {
             "file": "kimono-adult-mama-maison-nr-kasugai-03.jpg",
             "name": "ママ着物 紫紺",
             "desc": "紫紺",
             "category": "mama",
-            "detail": "kimono-adult-mama-detail-maison-nr-kasugai-03.jpg"
+            "detail": "kimono-adult-mama-detail-maison-nr-kasugai-03.jpg",
+            "height": "147〜157cm"
+          },
+          {
+            "file": "kimono-adult-mama-maison-nr-kasugai-01.jpg",
+            "name": "ママ着物 若草色",
+            "desc": "若草色",
+            "category": "mama",
+            "detail": "kimono-adult-mama-detail-maison-nr-kasugai-01.jpg",
+            "height": "149〜159cm"
+          },
+          {
+            "file": "kimono-adult-mama-maison-nr-kasugai-02.jpg",
+            "name": "ママ着物 白練",
+            "desc": "白練",
+            "category": "mama",
+            "detail": "kimono-adult-mama-detail-maison-nr-kasugai-02.jpg",
+            "height": "153〜163cm"
           },
           {
             "file": "kimono-adult-mama-maison-nr-kasugai-04.jpg",
             "name": "ママ着物 山吹茶",
             "desc": "山吹茶",
             "category": "mama",
-            "detail": "kimono-adult-mama-detail-maison-nr-kasugai-04.jpg"
+            "detail": "kimono-adult-mama-detail-maison-nr-kasugai-04.jpg",
+            "height": "155〜165cm"
           },
           {
             "file": "kimono-adult-mama-maison-nr-kasugai-05.jpg",
             "name": "ママ着物 水色",
             "desc": "水色",
             "category": "mama",
-            "detail": "kimono-adult-mama-detail-maison-nr-kasugai-05.jpg"
+            "detail": "kimono-adult-mama-detail-maison-nr-kasugai-05.jpg",
+            "height": "159〜169cm"
+          },
+          {
+            "file": "kimono-adult-papa-maison-nr-kasugai-04.jpg",
+            "name": "パパ着物 鼠色",
+            "desc": "鼠色",
+            "category": "papa",
+            "detail": "kimono-adult-papa-detail-maison-nr-kasugai-04.jpg",
+            "height": "156〜166cm"
+          },
+          {
+            "file": "kimono-adult-papa-maison-nr-kasugai-01.jpg",
+            "name": "パパ着物 深緑",
+            "desc": "深緑",
+            "category": "papa",
+            "detail": "kimono-adult-papa-detail-maison-nr-kasugai-01.jpg",
+            "height": "161〜171cm"
+          },
+          {
+            "file": "kimono-adult-papa-maison-nr-kasugai-03.jpg",
+            "name": "パパ着物 焦茶",
+            "desc": "焦茶",
+            "category": "papa",
+            "detail": "kimono-adult-papa-detail-maison-nr-kasugai-03.jpg",
+            "height": "171〜181cm"
+          },
+          {
+            "file": "kimono-adult-papa-maison-nr-kasugai-02.jpg",
+            "name": "パパ着物 藍色",
+            "desc": "藍色",
+            "category": "papa",
+            "detail": "kimono-adult-papa-detail-maison-nr-kasugai-02.jpg",
+            "height": "182〜192cm"
           },
           {
             "file": "shichigosan-family-kimono-maison-nr-kasugai-01.jpg",
@@ -9564,7 +9617,7 @@ window.SITE_DATA = {
                   ],
                   "link": {
                     "href": "kimono.html#mama",
-                    "label": "ママの着物を見る"
+                    "label": "ママ・パパの着物を見る"
                   }
                 }
               ]
