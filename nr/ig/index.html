@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-P3H6H7NT');</script>
+<!-- End Google Tag Manager -->
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="robots" content="noindex,follow"/>
+<title>Maison nr. Instagram</title>
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-nr-32.png"/>
+<!--
+  Instagram へ送る中継ページ（2026-12-01 大輔さん「Sing 春日井の QR を HP と Instagram の両方に」）。
+  紙・チラシの QR は instagram.com を直接指すと、どこから来たかが数えられない（Instagram は UTM を出さない）。
+  ここを一度通すと GA4 に「utm_* 付きで /nr/ig/ を開いた」が残り、そのあと Instagram に移る。
+  QR の例：https://trunklii.com/nr/ig/?utm_source=sing_kasugai&utm_medium=print&utm_campaign=nr_20261201_sing-kasugai-dec&utm_content=instagram
+  印刷した QR が指すページなので、この場所（/nr/ig/）は消さない・変えない。
+-->
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#1f1c18;color:#f0ead8;font-family:"Yu Gothic","YuGothic","Hiragino Sans",sans-serif;text-align:center}
+  a{color:#f0ead8}
+  p{margin:.4em 1em;font-size:15px;line-height:1.8}
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P3H6H7NT"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<main>
+  <p>Maison nr. の Instagram へ移動します…</p>
+  <p><a id="go" href="https://www.instagram.com/maison_nr._/">移動しないときはこちら（@maison_nr._）</a></p>
+</main>
+<script>
+  // GA4 が開いた記録を送る時間を少し待ってから Instagram へ（待ちすぎないよう最長 1.2 秒）
+  (function(){
+    var url = document.getElementById('go').href, done = false;
+    function go(){ if (done) return; done = true; location.replace(url); }
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: 'ig_redirect', eventCallback: function(){ setTimeout(go, 300); }, eventTimeout: 1000 });
+    setTimeout(go, 1200);
+  })();
+</script>
+</body>
+</html>
