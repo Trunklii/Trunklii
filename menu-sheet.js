@@ -217,7 +217,16 @@
         + '</div>';
     });
     // 4群（七五三）は、紙と同じく左の列の2つを積む
-    if (cards.length === 4) cards = ['<div class="mn-ogpair">' + cards[0] + cards[1] + '</div>', cards[2], cards[3]];
+    // "stack": true が並んだカードは1列に積む（nr. 七五三は大人着物を左端にし、生花髪飾り＋その他を積む・2026-11-30）
+    if (items.some(function (g) { return g.stack; })) {
+      var out = [];
+      for (var i = 0; i < cards.length; i++) {
+        if (items[i].stack && items[i + 1] && items[i + 1].stack) {
+          out.push('<div class="mn-ogpair">' + cards[i] + cards[i + 1] + '</div>'); i++;
+        } else out.push(cards[i]);
+      }
+      cards = out;
+    } else if (cards.length === 4) cards = ['<div class="mn-ogpair">' + cards[0] + cards[1] + '</div>', cards[2], cards[3]];
     return '<div class="mn-opts' + (items.length === 4 ? ' g4' : '') + (items.length > 1 ? ' mn-swipe' : '') + '">' + cards.join('') + '</div>';
   }
 

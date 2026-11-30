@@ -133,14 +133,23 @@
       { key:'mairi-7g', sub:'7 Year Old Girl',  jp:'七歳女の子', group:'mairi', gender:'girl' },
       { key:'mairi-3b', sub:'3 Year Old Boy',   jp:'三歳男の子', group:'mairi', gender:'boy' },
       { key:'mairi-5b', sub:'5 Year Old Boy',   jp:'五歳男の子', group:'mairi', gender:'boy' },
-      { key:'mama',         sub:'Rental Kimono for Mama', jp:'ママの着物',   group:'parents', gender:'' },
-      { key:'papa',         sub:'Rental Kimono for Papa', jp:'パパの着物',   group:'parents', gender:'' },
+      { key:'mama',         sub:'For Mama', jp:'ママの着物',   group:'parents', gender:'' },
+      { key:'papa',         sub:'For Papa', jp:'パパの着物',   group:'parents', gender:'' },
       { key:'parents-look', sub:'Styling',                jp:'着用イメージ', group:'parents', gender:'' }
     ];
     // 大人着物（ママの着物・着用イメージ）は nr. だけ（2026-11-17 大輔さん）
     if(location.pathname.indexOf('/nr/') === -1){
       GROUPS = GROUPS.filter(function(g){ return g.key !== 'parents'; });
       CATS = CATS.filter(function(c){ return c.group !== 'parents'; });
+    }
+    // 出すグループ・隠すカテゴリを site-data で選ぶ（nr. は当面 大人着物だけ・着用イメージは持ち込み着物なので出さない 2026-11-30）
+    var KCFG = (studio && studio.kimono) || {};
+    if(Array.isArray(KCFG.groups) && KCFG.groups.length){
+      GROUPS = GROUPS.filter(function(g){ return KCFG.groups.indexOf(g.key) !== -1; });
+      CATS = CATS.filter(function(c){ return KCFG.groups.indexOf(c.group) !== -1; });
+    }
+    if(Array.isArray(KCFG.hideCats)){
+      CATS = CATS.filter(function(c){ return KCFG.hideCats.indexOf(c.key) === -1; });
     }
     CATS.forEach(function(c){ if(!CAT_JP[c.key]) CAT_JP[c.key] = c.jp; });   // メニュー(key)→タグ(日本語)の対応
     // STUDIO_KEY を判定
@@ -224,6 +233,15 @@
       + '</a>';
     }
     // TOPで絞り込み中は、その分類の着物をすべて表示する(1着=1枚)
+    // PCでは全部の着物を1着ずつ並べ、スマホはカテゴリのカードのまま（site-data kimono.topAll・nr. 2026-11-30 案B）
+    function topDefaultCards(inCats){
+      var mini = inCats.map(miniCardHtml).join('');
+      if(!KCFG.topAll) return mini;
+      var all = inCats.map(function(c){
+        return (byCat[c.key] || []).map(function(it){ return itemCardHtml(c, it).replace('class="kim-cat kim-mini"', 'class="kim-cat kim-mini kim-top-pc"'); }).join('');
+      }).join('');
+      return mini.replace(/class="kim-cat kim-mini"/g, 'class="kim-cat kim-mini kim-top-sp"') + all;
+    }
     function itemCardHtml(c, it){
       var f = it.file || '';
       return '<a class="kim-cat kim-mini" href="kimono.html#' + c.key + '"'
@@ -239,7 +257,7 @@
       + '</div>';
     }
     // TOPは「スタジオ撮影着物」のみ表示(お詣り着物は一覧ページ kimono.html に掲載)
-    var groups = isFull ? GROUPS : GROUPS.filter(function(g){ return g.key === 'studio'; });
+    var groups = (isFull || KCFG.groups) ? GROUPS : GROUPS.filter(function(g){ return g.key === 'studio'; });
     if(!isFull){
       // 絞り込みの選択に応じてTOPのグリッドを描き直す
       window.__kimRenderTop = function(sel){
@@ -250,7 +268,7 @@
                     .map(function(c){
                       return (byCat[c.key] || []).map(function(it){ return itemCardHtml(c, it); }).join('');
                     }).join('')
-            : inCats.map(miniCardHtml).join('');
+            : topDefaultCards(inCats);
           return cards ? topGroupHtml(g, cards) : '';
         }).join('');
       };
@@ -265,7 +283,7 @@
               + '<div class="kim-list">' + fullCardHtml(c) + '</div>'
             + '</section>';
           }).join('')
-        : inCats.map(miniCardHtml).join('');
+        : topDefaultCards(inCats);
       // 大人着物の一覧には身長の相談の案内を添える（2026-11-30 大輔さん）
       var groupNote = (isFull && g.key === 'parents')
         ? '<p class="kim-group-note">ご希望の着物とご家族の身長に関してはご予約後にご相談できます。</p>' : '';
