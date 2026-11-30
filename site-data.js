@@ -9617,7 +9617,13 @@ window.SITE_DATA = {
                   ],
                   "link": {
                     "href": "kimono.html#mama",
-                    "label": "ママ・パパの着物を見る"
+                    "label": "ママ・パパの着物を見る",
+                    "en": "Rental Kimono for Parents",
+                    "images": [
+                      "kimono-adult-mama-detail-maison-nr-kasugai-04.jpg",
+                      "kimono-adult-papa-detail-maison-nr-kasugai-01.jpg",
+                      "kimono-adult-mama-detail-maison-nr-kasugai-05.jpg"
+                    ]
                   }
                 }
               ]

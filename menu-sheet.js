@@ -97,6 +97,15 @@
     '.mn-og .mn-sub{font-family:var(--serif);font-weight:300;font-size:.7rem;line-height:1.8;color:var(--mid);padding:0 0 .5rem}',
     '.mn-og .mn-head{font-family:var(--serif);font-weight:400;font-size:.8rem;color:var(--accent-text);padding:.9rem 0 .1rem}',
     '.mn-og .mn-link{display:block;margin-top:.9rem;text-align:right;font-family:var(--serif);font-size:.76rem;letter-spacing:.06em;color:var(--accent,#7a3b4a);text-decoration:none;border-bottom:none}',
+    /* 写真のバナー（link.images があるとき・大人着物 2026-11-30） */
+    '.mn-og .mn-banner{position:relative;display:block;margin-top:1.1rem;height:128px;overflow:hidden;text-decoration:none;color:#fff;background:#3a302a}',
+    '.mn-og .mn-banner-imgs{position:absolute;inset:0;display:flex}',
+    '.mn-og .mn-banner-imgs span{flex:1;background-size:cover;background-position:center;transition:transform .6s ease}',
+    '.mn-og .mn-banner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(28,20,16,.72) 0%,rgba(28,20,16,.38) 60%,rgba(28,20,16,.2) 100%)}',
+    '.mn-og .mn-banner-t{position:absolute;left:1rem;right:1rem;bottom:.9rem;z-index:1;display:flex;flex-direction:column;gap:.15rem}',
+    '.mn-og .mn-banner-t small{font-family:var(--sans);font-weight:300;font-size:.56rem;letter-spacing:.2em;text-transform:uppercase;opacity:.85}',
+    '.mn-og .mn-banner-t b{font-family:var(--serif);font-weight:400;font-size:.92rem;letter-spacing:.08em}',
+    '.mn-og .mn-banner:hover .mn-banner-imgs span{transform:scale(1.04)}',
     '.mn-og .mn-note{font-family:var(--serif);font-weight:300;font-size:.7rem;line-height:1.85;color:var(--mid);margin:.8rem 0 0;padding-top:.7rem;border-top:1px solid var(--border)}',
     /* ── 最下部 ── */
     '.mn-foot{font-family:var(--serif);font-weight:400;font-size:.95rem;letter-spacing:.06em;color:var(--accent-text);text-align:center;margin:2.6rem 0 1rem}',
@@ -200,7 +209,11 @@
         + '<div class="mn-og-t">' + esc(g.title) + (g.en ? '<small>' + esc(g.en) + '</small>' : '') + '</div>'
         + '<dl>' + rows + '</dl>'
         + (g.note ? '<p class="mn-note">' + esc(g.note) + '</p>' : '')
-        + (g.link ? '<a class="mn-link" href="' + esc(g.link.href) + '">' + esc(g.link.label) + ' ›</a>' : '')
+        + (g.link ? (g.link.images && g.link.images.length
+            ? '<a class="mn-banner" href="' + esc(g.link.href) + '" aria-label="' + esc(g.link.label) + '">'
+              + '<span class="mn-banner-imgs">' + g.link.images.map(function(f){ return '<span style="background-image:url(\'' + esc(f) + '\')"></span>'; }).join('') + '</span>'
+              + '<span class="mn-banner-t">' + (g.link.en ? '<small>' + esc(g.link.en) + '</small>' : '') + '<b>' + esc(g.link.label) + ' ›</b></span></a>'
+            : '<a class="mn-link" href="' + esc(g.link.href) + '">' + esc(g.link.label) + ' ›</a>') : '')
         + '</div>';
     });
     // 4群（七五三）は、紙と同じく左の列の2つを積む
