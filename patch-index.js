@@ -133,14 +133,23 @@
       { key:'mairi-7g', sub:'7 Year Old Girl',  jp:'七歳女の子', group:'mairi', gender:'girl' },
       { key:'mairi-3b', sub:'3 Year Old Boy',   jp:'三歳男の子', group:'mairi', gender:'boy' },
       { key:'mairi-5b', sub:'5 Year Old Boy',   jp:'五歳男の子', group:'mairi', gender:'boy' },
-      { key:'mama',         sub:'Rental Kimono for Mama', jp:'ママの着物',   group:'parents', gender:'' },
-      { key:'papa',         sub:'Rental Kimono for Papa', jp:'パパの着物',   group:'parents', gender:'' },
+      { key:'mama',         sub:'For Mama', jp:'ママの着物',   group:'parents', gender:'' },
+      { key:'papa',         sub:'For Papa', jp:'パパの着物',   group:'parents', gender:'' },
       { key:'parents-look', sub:'Styling',                jp:'着用イメージ', group:'parents', gender:'' }
     ];
     // 大人着物（ママの着物・着用イメージ）は nr. だけ（2026-11-17 大輔さん）
     if(location.pathname.indexOf('/nr/') === -1){
       GROUPS = GROUPS.filter(function(g){ return g.key !== 'parents'; });
       CATS = CATS.filter(function(c){ return c.group !== 'parents'; });
+    }
+    // 出すグループ・隠すカテゴリを site-data で選ぶ（nr. は当面 大人着物だけ・着用イメージは持ち込み着物なので出さない 2026-11-30）
+    var KCFG = (studio && studio.kimono) || {};
+    if(Array.isArray(KCFG.groups) && KCFG.groups.length){
+      GROUPS = GROUPS.filter(function(g){ return KCFG.groups.indexOf(g.key) !== -1; });
+      CATS = CATS.filter(function(c){ return KCFG.groups.indexOf(c.group) !== -1; });
+    }
+    if(Array.isArray(KCFG.hideCats)){
+      CATS = CATS.filter(function(c){ return KCFG.hideCats.indexOf(c.key) === -1; });
     }
     CATS.forEach(function(c){ if(!CAT_JP[c.key]) CAT_JP[c.key] = c.jp; });   // メニュー(key)→タグ(日本語)の対応
     // STUDIO_KEY を判定
@@ -239,7 +248,7 @@
       + '</div>';
     }
     // TOPは「スタジオ撮影着物」のみ表示(お詣り着物は一覧ページ kimono.html に掲載)
-    var groups = isFull ? GROUPS : GROUPS.filter(function(g){ return g.key === 'studio'; });
+    var groups = (isFull || KCFG.groups) ? GROUPS : GROUPS.filter(function(g){ return g.key === 'studio'; });
     if(!isFull){
       // 絞り込みの選択に応じてTOPのグリッドを描き直す
       window.__kimRenderTop = function(sel){

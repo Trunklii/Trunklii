@@ -506,8 +506,9 @@ body.sheet-open .qa-bot-toggle,body.sheet-open .float-book,body.sheet-open .to-t
    お客様が料金もキャンセルポリシーも見られないまま予約するのを避けるため、
    #plans / #calendar / #reservation / #cancel-policy / #qa をこのリストから外している。
    （キャンセル料を請求する根拠になるので、予約前に読める状態にしておく） */
-#kimono,#costume,#goods,#calendar{display:none!important}
-:is(.nav-item,.mob-item,.footer-links li):has(a:is([href="#kimono"],[href="#costume"],[href="#goods"],[href="#calendar"])){display:none}
+/* #kimono は 2026-11-30 に公開（大人着物だけ・子どもの着物は写真がそろってから。site-data の nr.kimono.groups） */
+#costume,#goods,#calendar{display:none!important}
+:is(.nav-item,.mob-item,.footer-links li):has(a:is([href="#costume"],[href="#goods"],[href="#calendar"])){display:none}
 /* #calendar を隠しているのは、静的な料金凡例が et. の 753 料金（A ¥6,600 / B ¥8,800 / C ¥9,900）で、
    nr. には tiers データが無いため。nr. の 753 は ¥60,000 / ¥63,000＋土日祝・ハイシーズン各 +¥5,500 と
    体系そのものが違い、A/B/C の区分が存在しない。nr. 用の料金表を用意するまでは出さないこと。 */
@@ -1870,7 +1871,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <span class="footer-copy" id="footer-copy"></span>
 </footer>
 
-<script src="../site-data.js?v=20261004a"></script>
+<script src="../site-data.js?v=20261130c"></script>
 <script>
 const STUDIO_KEY = location.pathname.includes('/nr/') ? 'nr' : 'et';
 let heroTimer, lbImages=[], lbNos=[], lbIdx=0;
@@ -3229,7 +3230,7 @@ init();
   }
 })();
 </script>
-  <script src="../patch-index.js?v=20260910b"></script>
+  <script src="../patch-index.js?v=20261130b"></script>
 
 <script>
 /* 受付開始の文言を切り替える仕組み。
