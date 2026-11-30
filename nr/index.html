@@ -1993,7 +1993,7 @@ async function init(){
     }, { passive: true });
     updateGalleryCounter();
   })();
-  galleryLimit = 20;
+  galleryLimit = GALLERY_DEFAULT;
   applyGalleryLimit();
   buildFloatFilters();
 
@@ -2277,7 +2277,7 @@ function filterGallery(cat, btn){
   const grid = document.getElementById('g-grid');
   if(grid){ grid.scrollLeft = 0; }
   updateGalleryCounter();
-  galleryLimit = 20;      // フィルタ変更で表示枚数をリセット
+  galleryLimit = GALLERY_DEFAULT;      // フィルタ変更で表示枚数をリセット
   applyGalleryLimit();
   syncFloatFilters();
   scrollToGalleryTop();   // 絞り込んだら写真エリアの先頭へ
@@ -2359,7 +2359,8 @@ function layoutMasonryGrid(grid){
 let masonryT;
 window.addEventListener('resize', ()=>{ clearTimeout(masonryT); masonryT = setTimeout(layoutMasonry, 150); });
 window.addEventListener('load', layoutMasonry);   // 初期幅確定後に再レイアウト
-let galleryLimit = 20;   // 表示枚数(30枚デフォルト・±30)
+const GALLERY_DEFAULT = 40;   // 開いた時点の表示枚数（View More・＋－は20枚ずつ）
+let galleryLimit = GALLERY_DEFAULT;
 function applyGalleryLimit(){
   let shown = 0;
   document.querySelectorAll('#g-grid .g-item').forEach(it=>{
@@ -2379,13 +2380,13 @@ function updateGalleryMoreUI(){
   const cnt = document.getElementById('g-more-count');
   if(cnt) cnt.textContent = shown + ' / ' + total + '　（あと ' + rem + ' 枚）';
   const fMore = document.getElementById('g-fab-more'); if(fMore) fMore.disabled = rem <= 0;
-  const fLess = document.getElementById('g-fab-less'); if(fLess) fLess.disabled = galleryLimit <= 20;
+  const fLess = document.getElementById('g-fab-less'); if(fLess) fLess.disabled = galleryLimit <= GALLERY_DEFAULT;
 }
 function galleryMore(delta){
   const items = [...document.querySelectorAll('#g-grid .g-item:not(.hidden)')];
   const total = items.length;
   const oldLimit = galleryLimit;
-  const lim = Math.min(Math.max(20, galleryLimit + delta), Math.max(20, total));
+  const lim = Math.min(Math.max(GALLERY_DEFAULT, galleryLimit + delta), Math.max(GALLERY_DEFAULT, total));
   galleryLimit = lim;
   if(delta > 0){                       // 追加分をフェードイン
     items.forEach((it,idx)=>{
