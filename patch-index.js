@@ -221,9 +221,7 @@
     function miniCardHtml(c){
       var items = byCat[c.key] || [];
       var has = items.length > 0;
-      // 代表の1着は "top": true の着物（なければ先頭）。2026-11-30 nr. 大人着物
-      var rep = has ? (items.filter(function(it){ return it.top; })[0] || items[0]) : null;
-      var f = has ? (rep.file || '') : '';
+      var f = has ? (items[0].file || '') : '';
       var img = has
         ? '<div class="kim-mini-img" style="background-image:url(\'' + f + '\')"></div>'
         : '<div class="kim-mini-img is-empty"><span>Coming Soon</span></div>';
@@ -232,12 +230,7 @@
         + ' data-cat="' + c.key + '" data-group="' + c.group + '" data-gender="' + (c.gender||'') + '" data-title="' + c.jp + '">'
         + img
         + '<div class="kim-mini-cap"><span class="kim-mini-en">' + c.sub + '</span><span class="kim-mini-jp">' + c.jp + '</span>' + count + '</div>'
-      + '</a>'
-      // PCでは代表の着物の柄の寄りを隣に並べる（site-data kimono.topDetail・スマホは出さない）
-      + ((KCFG.topDetail && rep && rep.detail)
-        ? '<a class="kim-cat kim-mini kim-mini-detail" href="kimono.html#' + c.key + '" data-cat="' + c.key + '" data-group="' + c.group + '" data-title="' + c.jp + '" aria-label="' + c.jp + 'の柄">'
-          + '<div class="kim-mini-img" style="background-image:url(\'' + rep.detail + '\')"></div></a>'
-        : '');
+      + '</a>';
     }
     // TOPで絞り込み中は、その分類の着物をすべて表示する(1着=1枚)
     function itemCardHtml(c, it){

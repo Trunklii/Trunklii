@@ -7930,7 +7930,6 @@ window.SITE_DATA = {
         "hideCats": [
           "parents-look"
         ],
-        "topDetail": true,
         "items": [
           {
             "file": "shichigosan-maison-nr-kasugai-01.jpg",
@@ -8052,8 +8051,7 @@ window.SITE_DATA = {
             "desc": "若草色",
             "category": "mama",
             "detail": "kimono-adult-mama-detail-maison-nr-kasugai-01.jpg",
-            "height": "149〜159cm",
-            "top": true
+            "height": "149〜159cm"
           },
           {
             "file": "kimono-adult-mama-maison-nr-kasugai-02.jpg",
@@ -8093,8 +8091,7 @@ window.SITE_DATA = {
             "desc": "深緑",
             "category": "papa",
             "detail": "kimono-adult-papa-detail-maison-nr-kasugai-01.jpg",
-            "height": "161〜171cm",
-            "top": true
+            "height": "161〜171cm"
           },
           {
             "file": "kimono-adult-papa-maison-nr-kasugai-03.jpg",
