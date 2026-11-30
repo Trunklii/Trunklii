@@ -1192,6 +1192,8 @@ body.is-ready .qa-bot-toggle{opacity:.5;transform:translateY(0) scale(1)}
 .kim-mini{position:relative;display:block;text-decoration:none;color:inherit;background:none!important;padding:0!important;border:none!important;box-shadow:none!important;overflow:hidden}
 .kim-mini-img{width:100%;aspect-ratio:3/4;background-size:cover;background-position:center;background-color:#d8d3cb;transition:transform .6s var(--ease),opacity .3s}
 .kim-mini:hover .kim-mini-img{transform:scale(1.03)}
+.kim-top-pc{display:none!important}
+@media(min-width:961px){.kim-top-sp{display:none!important}.kim-top-pc{display:block!important}.kim-mini-grid .kim-group-cards:has(.kim-top-pc){grid-template-columns:repeat(6,1fr)!important}.kim-top-pc .kim-mini-en{display:none}}
 .kim-mini-img.is-empty{display:flex;align-items:center;justify-content:center;font-family:var(--sans);font-size:.6rem;letter-spacing:.12em;color:#fff}
 /* キャプションは写真の上にオーバーレイ */
 .kim-mini-cap{
@@ -1871,7 +1873,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <span class="footer-copy" id="footer-copy"></span>
 </footer>
 
-<script src="../site-data.js?v=20261130d"></script>
+<script src="../site-data.js?v=20261130f"></script>
 <script>
 const STUDIO_KEY = location.pathname.includes('/nr/') ? 'nr' : 'et';
 let heroTimer, lbImages=[], lbNos=[], lbIdx=0;
@@ -3230,7 +3232,7 @@ init();
   }
 })();
 </script>
-  <script src="../patch-index.js?v=20261130b"></script>
+  <script src="../patch-index.js?v=20261130d"></script>
 
 <script>
 /* 受付開始の文言を切り替える仕組み。

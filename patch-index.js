@@ -233,6 +233,15 @@
       + '</a>';
     }
     // TOPで絞り込み中は、その分類の着物をすべて表示する(1着=1枚)
+    // PCでは全部の着物を1着ずつ並べ、スマホはカテゴリのカードのまま（site-data kimono.topAll・nr. 2026-11-30 案B）
+    function topDefaultCards(inCats){
+      var mini = inCats.map(miniCardHtml).join('');
+      if(!KCFG.topAll) return mini;
+      var all = inCats.map(function(c){
+        return (byCat[c.key] || []).map(function(it){ return itemCardHtml(c, it).replace('class="kim-cat kim-mini"', 'class="kim-cat kim-mini kim-top-pc"'); }).join('');
+      }).join('');
+      return mini.replace(/class="kim-cat kim-mini"/g, 'class="kim-cat kim-mini kim-top-sp"') + all;
+    }
     function itemCardHtml(c, it){
       var f = it.file || '';
       return '<a class="kim-cat kim-mini" href="kimono.html#' + c.key + '"'
@@ -259,7 +268,7 @@
                     .map(function(c){
                       return (byCat[c.key] || []).map(function(it){ return itemCardHtml(c, it); }).join('');
                     }).join('')
-            : inCats.map(miniCardHtml).join('');
+            : topDefaultCards(inCats);
           return cards ? topGroupHtml(g, cards) : '';
         }).join('');
       };
@@ -274,7 +283,7 @@
               + '<div class="kim-list">' + fullCardHtml(c) + '</div>'
             + '</section>';
           }).join('')
-        : inCats.map(miniCardHtml).join('');
+        : topDefaultCards(inCats);
       // 大人着物の一覧には身長の相談の案内を添える（2026-11-30 大輔さん）
       var groupNote = (isFull && g.key === 'parents')
         ? '<p class="kim-group-note">ご希望の着物とご家族の身長に関してはご予約後にご相談できます。</p>' : '';
