@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-P3H6H7NT');</script>
+<!-- End Google Tag Manager -->
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="robots" content="noindex,follow"/>
+<title>Studio et. ご予約ページへ</title>
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-et-32.png"/>
+<!--
+  Studio et. の予約（STORES）へ送る中継ページ（2026-12-01 クリスマスメールの予約ボタンを数えるため）。
+  STORES の予約ページは UTM を記録しないので、メールのボタンから直接 STORES を指すと、何人が開いたか分からない。
+  ここを一度通すと GA4 に「utm_* 付きで /et/r/ を開いた」が残り、そのあと自動で STORES の予約ページへ移る。
+  例：https://trunklii.com/et/r/?utm_source=email&utm_medium=email&utm_campaign=et_20261201_xmas-gift&utm_content=reserve_button
+  メールに載せたら、送ったメールはあとから直せないので、この場所（/et/r/）は消さない・変えない。
+-->
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100svh;background:#fffdf8;color:#2b2622;font-family:"Yu Gothic","YuGothic","Hiragino Sans",sans-serif;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px}
+  .logo{width:120px;aspect-ratio:672/445;margin:0 auto 18px;background:#2b2622;-webkit-mask:url(../../assets/et-logo.png) center/contain no-repeat;mask:url(../../assets/et-logo.png) center/contain no-repeat}
+  p{margin:0 0 18px;font-size:15px;line-height:1.9}
+  a.btn{display:inline-block;padding:15px 36px;background:#c97b4a;color:#fff;text-decoration:none;font-size:15px;letter-spacing:.06em}
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P3H6H7NT"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<main>
+  <div class="logo" role="img" aria-label="Studio et."></div>
+  <p>ご予約ページへ移動しています…</p>
+  <a class="btn" id="go" href="https://studio-et.stores.jp/reserve/hashima/733693">移動しない場合はこちら</a>
+</main>
+<script>
+(function(){
+  var url=document.getElementById('go').href, done=false;
+  function go(){ if(done) return; done=true; location.replace(url); }
+  // GTM が読み込まれてページビューを送ったあとに移る。GTM が読めないときも 1.5 秒で移る
+  window.dataLayer=window.dataLayer||[];
+  window.dataLayer.push({event:'et_reserve_redirect', eventCallback:function(){ setTimeout(go,300); }, eventTimeout:1500});
+  setTimeout(go,1500);
+})();
+</script>
+</body>
+</html>

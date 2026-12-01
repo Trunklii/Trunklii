@@ -16,6 +16,7 @@
 | `/nr/s/ig/` | `/nr/ig/`（同じ UTM ＋ utm_content=instagram）→ Instagram @maison_nr._ | Sing 春日井 2026年12月号 |
 | `/nr/ig/` | GA4 に記録し、「Instagram を開く」ボタンで @maison_nr._ へ（自動では移さない。iPhone の確認ダイアログを出さないため） | 上の `/nr/s/ig/` から使う |
 | `/nr/`・`/nr/?utm_…` | Maison nr. のトップ | Sing 春日井 2026年12月号（長い URL の版） |
+| `/et/r/` | GA4 に記録してから、自動で Studio et. の STORES 予約ページへ | et. クリスマスメール 2026年12月（予約ボタン。送ったメールも直せないので同じ扱い） |
 
 新しく印刷物の QR を作ったら、この表に足してください。
 
