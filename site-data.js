@@ -377,6 +377,159 @@ window.SITE_DATA = {
       },
       "gallery": [
         {
+          "no": "0828",
+          "file": "g/birthday-studio-et-hashima-37.jpg",
+          "caption": "バースデー",
+          "date": "2026.11.18",
+          "ar": 0.6667,
+          "tags": [
+            "birthday"
+          ]
+        },
+        {
+          "no": "0826",
+          "file": "g/shichigosan-boy-studio-et-hashima-43.jpg",
+          "caption": "753",
+          "date": "2026.11.01",
+          "ar": 1.2523,
+          "tags": [
+            "753",
+            "753boy"
+          ]
+        },
+        {
+          "no": "0827",
+          "file": "g/shichigosan-boy-studio-et-hashima-44.jpg",
+          "caption": "753",
+          "date": "2026.11.01",
+          "ar": 1.2523,
+          "tags": [
+            "753",
+            "753boy"
+          ]
+        },
+        {
+          "no": "0825",
+          "file": "g/shichigosan-girl-studio-et-hashima-96.jpg",
+          "caption": "753",
+          "date": "2026.10.25",
+          "ar": 1.25,
+          "tags": [
+            "753",
+            "753girl"
+          ]
+        },
+        {
+          "no": "0823",
+          "file": "g/shichigosan-girl-studio-et-hashima-94.jpg",
+          "caption": "753",
+          "date": "2026.10.06",
+          "ar": 1.25,
+          "tags": [
+            "753",
+            "753girl"
+          ]
+        },
+        {
+          "no": "0824",
+          "file": "g/shichigosan-girl-studio-et-hashima-95.jpg",
+          "caption": "753",
+          "date": "2026.10.06",
+          "ar": 1.25,
+          "tags": [
+            "753",
+            "753girl"
+          ]
+        },
+        {
+          "no": "0821",
+          "file": "g/shichigosan-boy-studio-et-hashima-41.jpg",
+          "caption": "753",
+          "date": "2026.09.27",
+          "ar": 1.25,
+          "tags": [
+            "753",
+            "753boy"
+          ]
+        },
+        {
+          "no": "0822",
+          "file": "g/shichigosan-boy-studio-et-hashima-42.jpg",
+          "caption": "753",
+          "date": "2026.09.27",
+          "ar": 1.2491,
+          "tags": [
+            "753",
+            "753boy"
+          ]
+        },
+        {
+          "no": "0818",
+          "file": "g/shichigosan-girl-studio-et-hashima-91.jpg",
+          "caption": "753",
+          "date": "2026.09.24",
+          "ar": 1.25,
+          "tags": [
+            "753",
+            "753girl"
+          ]
+        },
+        {
+          "no": "0819",
+          "file": "g/shichigosan-girl-studio-et-hashima-92.jpg",
+          "caption": "753",
+          "date": "2026.09.24",
+          "ar": 1.2491,
+          "tags": [
+            "753",
+            "753girl"
+          ]
+        },
+        {
+          "no": "0820",
+          "file": "g/shichigosan-girl-studio-et-hashima-93.jpg",
+          "caption": "753",
+          "date": "2026.09.24",
+          "ar": 1.2491,
+          "tags": [
+            "753",
+            "753girl"
+          ]
+        },
+        {
+          "no": "0815",
+          "file": "g/shichigosan-boy-studio-et-hashima-38.jpg",
+          "caption": "753",
+          "date": "2026.09.22",
+          "ar": 1.25,
+          "tags": [
+            "753",
+            "753boy"
+          ]
+        },
+        {
+          "no": "0816",
+          "file": "g/shichigosan-boy-studio-et-hashima-39.jpg",
+          "caption": "753",
+          "date": "2026.09.22",
+          "ar": 1.2491,
+          "tags": [
+            "753",
+            "753boy"
+          ]
+        },
+        {
+          "no": "0817",
+          "file": "g/shichigosan-boy-studio-et-hashima-40.jpg",
+          "caption": "753",
+          "date": "2026.09.22",
+          "ar": 1.2491,
+          "tags": [
+            "753",
+            "753boy"
+          ]
+        },
+        {
           "no": "0812",
           "file": "g/shichigosan-girl-family-studio-et-hashima-01.jpg",
           "caption": "753",
