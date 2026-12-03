@@ -8237,6 +8237,12 @@ window.SITE_DATA = {
             "category": "3y-boy"
           },
           {
+            "file": "kimono-3yo-boy-maison-nr-kasugai-05.jpg",
+            "name": "三歳男の子 05",
+            "desc": "",
+            "category": "3y-boy"
+          },
+          {
             "file": "kimono-5yo-boy-maison-nr-kasugai-01.jpg",
             "name": "五歳男の子 01",
             "desc": "",
@@ -8257,12 +8263,6 @@ window.SITE_DATA = {
           {
             "file": "kimono-5yo-boy-maison-nr-kasugai-04.jpg",
             "name": "五歳男の子 04",
-            "desc": "",
-            "category": "5y-boy"
-          },
-          {
-            "file": "kimono-5yo-boy-maison-nr-kasugai-05.jpg",
-            "name": "五歳男の子 05",
             "desc": "",
             "category": "5y-boy"
           },
