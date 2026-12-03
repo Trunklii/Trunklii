@@ -7923,104 +7923,195 @@ window.SITE_DATA = {
       ],
       "kimono": {
         "heading": "Kimono",
-        "body": "お子さまの晴れの日を、ママ・パパも着物姿でご一緒に。\n身長に合わせて選べるレンタル着物をご用意しています。\n着付けと和装ヘアセットもスタジオで承ります。\n※ ママの着物には花飾りのヘアアレンジは付きません。",
+        "body": "七五三・お宮参り・ハーフ成人の着物をご用意しています。\nお子さまの晴れの日を、ママ・パパも着物姿でご一緒に。\nママ・パパの着物は身長に合わせて選べるレンタルです。\n着付けと和装ヘアセットもスタジオで承ります。\n※ ママの着物には花飾りのヘアアレンジは付きません。",
         "groups": [
+          "studio",
           "parents"
         ],
         "hideCats": [
-          "parents-look"
+          "parents-look",
+          "10y-boy"
         ],
-        "topAll": true,
         "items": [
           {
-            "file": "shichigosan-maison-nr-kasugai-01.jpg",
-            "name": "着物 A",
-            "desc": "古典柄",
+            "file": "kimono-3yo-girl-maison-nr-kasugai-01.jpg",
+            "name": "三歳女の子 01",
+            "desc": "",
             "category": "3y-girl"
           },
           {
-            "file": "shichigosan-maison-nr-kasugai-02.jpg",
-            "name": "着物 B",
-            "desc": "花柄",
+            "file": "kimono-3yo-girl-maison-nr-kasugai-02.jpg",
+            "name": "三歳女の子 02",
+            "desc": "",
             "category": "3y-girl"
           },
           {
-            "file": "shichigosan-maison-nr-kasugai-03.jpg",
-            "name": "着物 C",
-            "desc": "桜色",
+            "file": "kimono-3yo-girl-maison-nr-kasugai-03.jpg",
+            "name": "三歳女の子 03",
+            "desc": "",
             "category": "3y-girl"
           },
           {
-            "file": "kimono-3yo-boy-maison-nr-kasugai-01.jpg",
-            "name": "袴 A",
-            "desc": "藍墨",
-            "category": "3y-boy"
+            "file": "kimono-3yo-girl-maison-nr-kasugai-04.jpg",
+            "name": "三歳女の子 04",
+            "desc": "",
+            "category": "3y-girl"
           },
           {
-            "file": "kimono-3yo-boy-maison-nr-kasugai-02.jpg",
-            "name": "袴 B",
-            "desc": "墨黒",
-            "category": "3y-boy"
-          },
-          {
-            "file": "kimono-3yo-boy-maison-nr-kasugai-03.jpg",
-            "name": "袴 C",
-            "desc": "茶系",
-            "category": "3y-boy"
-          },
-          {
-            "file": "kimono-5yo-boy-maison-nr-kasugai-01.jpg",
-            "name": "袴 A",
-            "desc": "古典柄",
-            "category": "5y-boy"
-          },
-          {
-            "file": "kimono-5yo-boy-maison-nr-kasugai-02.jpg",
-            "name": "袴 B",
-            "desc": "幾何柄",
-            "category": "5y-boy"
-          },
-          {
-            "file": "photo-family-maison-nr-kasugai-01.jpg",
-            "name": "袴 C",
-            "desc": "麻の葉",
-            "category": "5y-boy"
+            "file": "kimono-3yo-girl-maison-nr-kasugai-05.jpg",
+            "name": "三歳女の子 05",
+            "desc": "",
+            "category": "3y-girl"
           },
           {
             "file": "kimono-7yo-girl-maison-nr-kasugai-01.jpg",
-            "name": "振袖 A",
-            "desc": "赤地花柄",
+            "name": "七歳女の子 01",
+            "desc": "",
             "category": "7y-girl"
           },
           {
             "file": "kimono-7yo-girl-maison-nr-kasugai-02.jpg",
-            "name": "振袖 B",
-            "desc": "金襴",
+            "name": "七歳女の子 02",
+            "desc": "",
             "category": "7y-girl"
           },
           {
             "file": "kimono-7yo-girl-maison-nr-kasugai-03.jpg",
-            "name": "振袖 C",
-            "desc": "白地刺繍",
+            "name": "七歳女の子 03",
+            "desc": "",
+            "category": "7y-girl"
+          },
+          {
+            "file": "kimono-7yo-girl-maison-nr-kasugai-04.jpg",
+            "name": "七歳女の子 04",
+            "desc": "",
+            "category": "7y-girl"
+          },
+          {
+            "file": "kimono-7yo-girl-maison-nr-kasugai-05.jpg",
+            "name": "七歳女の子 05",
+            "desc": "",
+            "category": "7y-girl"
+          },
+          {
+            "file": "kimono-7yo-girl-maison-nr-kasugai-06.jpg",
+            "name": "七歳女の子 06",
+            "desc": "",
             "category": "7y-girl"
           },
           {
             "file": "kimono-10yo-girl-maison-nr-kasugai-01.jpg",
-            "name": "振袖 A",
-            "desc": "桃色",
+            "name": "十歳女の子 01",
+            "desc": "",
             "category": "10y-girl"
           },
           {
             "file": "kimono-10yo-girl-maison-nr-kasugai-02.jpg",
-            "name": "振袖 B",
-            "desc": "青地",
+            "name": "十歳女の子 02",
+            "desc": "",
             "category": "10y-girl"
           },
           {
-            "file": "kimono-10yo-girl-maison-nr-kasugai-03.jpg",
-            "name": "振袖 C",
-            "desc": "白地",
-            "category": "10y-girl"
+            "file": "kimono-omiyamairi-maison-nr-kasugai-01.jpg",
+            "name": "お宮参り 01",
+            "desc": "",
+            "category": "omairi"
+          },
+          {
+            "file": "kimono-omiyamairi-maison-nr-kasugai-02.jpg",
+            "name": "お宮参り 02",
+            "desc": "",
+            "category": "omairi"
+          },
+          {
+            "file": "kimono-omiyamairi-maison-nr-kasugai-03.jpg",
+            "name": "お宮参り 03",
+            "desc": "",
+            "category": "omairi"
+          },
+          {
+            "file": "kimono-omiyamairi-maison-nr-kasugai-04.jpg",
+            "name": "お宮参り 04",
+            "desc": "",
+            "category": "omairi"
+          },
+          {
+            "file": "kimono-omiyamairi-maison-nr-kasugai-05.jpg",
+            "name": "お宮参り 05",
+            "desc": "",
+            "category": "omairi"
+          },
+          {
+            "file": "kimono-omiyamairi-maison-nr-kasugai-06.jpg",
+            "name": "お宮参り 06",
+            "desc": "",
+            "category": "omairi"
+          },
+          {
+            "file": "kimono-omiyamairi-maison-nr-kasugai-07.jpg",
+            "name": "お宮参り 07",
+            "desc": "",
+            "category": "omairi"
+          },
+          {
+            "file": "kimono-omiyamairi-maison-nr-kasugai-08.jpg",
+            "name": "お宮参り 08",
+            "desc": "",
+            "category": "omairi"
+          },
+          {
+            "file": "kimono-3yo-boy-maison-nr-kasugai-01.jpg",
+            "name": "三歳男の子 01",
+            "desc": "",
+            "category": "3y-boy"
+          },
+          {
+            "file": "kimono-3yo-boy-maison-nr-kasugai-02.jpg",
+            "name": "三歳男の子 02",
+            "desc": "",
+            "category": "3y-boy"
+          },
+          {
+            "file": "kimono-3yo-boy-maison-nr-kasugai-03.jpg",
+            "name": "三歳男の子 03",
+            "desc": "",
+            "category": "3y-boy"
+          },
+          {
+            "file": "kimono-3yo-boy-maison-nr-kasugai-04.jpg",
+            "name": "三歳男の子 04",
+            "desc": "",
+            "category": "3y-boy"
+          },
+          {
+            "file": "kimono-5yo-boy-maison-nr-kasugai-01.jpg",
+            "name": "五歳男の子 01",
+            "desc": "",
+            "category": "5y-boy"
+          },
+          {
+            "file": "kimono-5yo-boy-maison-nr-kasugai-02.jpg",
+            "name": "五歳男の子 02",
+            "desc": "",
+            "category": "5y-boy"
+          },
+          {
+            "file": "kimono-5yo-boy-maison-nr-kasugai-03.jpg",
+            "name": "五歳男の子 03",
+            "desc": "",
+            "category": "5y-boy"
+          },
+          {
+            "file": "kimono-5yo-boy-maison-nr-kasugai-04.jpg",
+            "name": "五歳男の子 04",
+            "desc": "",
+            "category": "5y-boy"
+          },
+          {
+            "file": "kimono-5yo-boy-maison-nr-kasugai-05.jpg",
+            "name": "五歳男の子 05",
+            "desc": "",
+            "category": "5y-boy"
           },
           {
             "file": "kimono-adult-mama-maison-nr-kasugai-07.jpg",
