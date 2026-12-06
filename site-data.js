@@ -8111,12 +8111,6 @@ window.SITE_DATA = {
             "category": "3y-girl"
           },
           {
-            "file": "kimono-3yo-girl-maison-nr-kasugai-05.jpg",
-            "name": "三歳女の子 05",
-            "desc": "",
-            "category": "3y-girl"
-          },
-          {
             "file": "kimono-7yo-girl-maison-nr-kasugai-01.jpg",
             "name": "七歳女の子 01",
             "desc": "",
@@ -8126,7 +8120,8 @@ window.SITE_DATA = {
             "file": "kimono-7yo-girl-maison-nr-kasugai-02.jpg",
             "name": "七歳女の子 02",
             "desc": "",
-            "category": "7y-girl"
+            "category": "7y-girl",
+            "top": true
           },
           {
             "file": "kimono-7yo-girl-maison-nr-kasugai-03.jpg",
@@ -8174,7 +8169,8 @@ window.SITE_DATA = {
             "file": "kimono-omiyamairi-maison-nr-kasugai-02.jpg",
             "name": "お宮参り 02",
             "desc": "",
-            "category": "omairi"
+            "category": "omairi",
+            "top": true
           },
           {
             "file": "kimono-omiyamairi-maison-nr-kasugai-03.jpg",
@@ -8222,7 +8218,8 @@ window.SITE_DATA = {
             "file": "kimono-3yo-boy-maison-nr-kasugai-02.jpg",
             "name": "三歳男の子 02",
             "desc": "",
-            "category": "3y-boy"
+            "category": "3y-boy",
+            "top": true
           },
           {
             "file": "kimono-3yo-boy-maison-nr-kasugai-03.jpg",
@@ -8243,6 +8240,12 @@ window.SITE_DATA = {
             "category": "3y-boy"
           },
           {
+            "file": "kimono-3yo-boy-maison-nr-kasugai-06.jpg",
+            "name": "三歳男の子 06",
+            "desc": "",
+            "category": "3y-boy"
+          },
+          {
             "file": "kimono-5yo-boy-maison-nr-kasugai-01.jpg",
             "name": "五歳男の子 01",
             "desc": "",
@@ -8258,7 +8261,8 @@ window.SITE_DATA = {
             "file": "kimono-5yo-boy-maison-nr-kasugai-03.jpg",
             "name": "五歳男の子 03",
             "desc": "",
-            "category": "5y-boy"
+            "category": "5y-boy",
+            "top": true
           },
           {
             "file": "kimono-5yo-boy-maison-nr-kasugai-04.jpg",

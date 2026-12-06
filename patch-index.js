@@ -221,7 +221,9 @@
     function miniCardHtml(c){
       var items = byCat[c.key] || [];
       var has = items.length > 0;
-      var f = has ? (items[0].file || '') : '';
+      // TOPのカードの写真は "top": true の着物、なければ先頭（nr. 2026-12-06 大輔さん）
+      var pick = items.filter(function(it){ return it.top; })[0] || items[0];
+      var f = has ? (pick.file || '') : '';
       var img = has
         ? '<div class="kim-mini-img" style="background-image:url(\'' + f + '\')"></div>'
         : '<div class="kim-mini-img is-empty"><span>Coming Soon</span></div>';
