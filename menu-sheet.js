@@ -57,6 +57,10 @@
     '.mn-duo>.mn-group{min-width:0}',
     '.mn-duo>.mn-group + .mn-group{margin-top:0}}',
     /* ── ② プラン ── */
+    /* 料金表の上の写真の列（sheet.photos があるとき・グループフォト 2026-12-10）。スマホは2枚ずつ */
+    '.mn-photos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem;margin:0 0 2.2rem}',
+    '.mn-photos span{aspect-ratio:3/2;background-size:cover;background-position:center;border-radius:2px}',
+    '@media(max-width:600px){.mn-photos{grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem}}',
     '.mn-plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem;align-items:start}',
     '.mn-plans.one{grid-template-columns:minmax(0,380px);justify-content:center}',
     '.mn-plan{background:#fff;border-radius:3px;box-shadow:0 1px 3px rgba(31,20,16,.06);overflow:hidden;display:flex;flex-direction:column}',
@@ -150,7 +154,7 @@
   function feeBox(step) {
     // 写真があるときは、プラン料金と同じカードの形で並べる
     if ((step.items || []).some(function (f) { return f.image; })) {
-      return groupBox({ title: step.label }, '<div class="mn-plans fee' + (step.items.length > 1 ? ' mn-swipe' : '') + '">' + step.items.map(function (f) {
+      return groupBox({ title: step.label }, '<div class="mn-plans fee' + (step.items.length > 1 ? ' mn-swipe' : ' one') + '">' + step.items.map(function (f) {
         return '<div class="mn-plan">'
           + (f.image ? '<div class="mn-plan-img" style="background-image:url(\'' + esc(f.image) + '\')" role="img" aria-label="' + esc(f.label) + '"></div>' : '')
           + '<div class="mn-plan-b">'
@@ -267,6 +271,7 @@
         + '<h2 class="mn-title">' + esc(sh.title) + '</h2>'
         + '<div class="mn-rule"></div>'
         + (sh.lead ? '<p class="mn-lead">' + sh.lead + '</p>' : '')
+        + (sh.photos && sh.photos.length ? '<div class="mn-photos">' + sh.photos.map(function (f) { return '<span style="background-image:url(\'' + esc(f) + '\')" role="img" aria-label="' + esc(sh.title) + '"></span>'; }).join('') + '</div>' : '')
         + body
         + (sur.footer ? '<div class="mn-foot">' + esc(sur.footer) + '</div>' : '')
         + (duo ? '' : notesHtml)
