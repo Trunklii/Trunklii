@@ -133,8 +133,8 @@
       { key:'mairi-7g', sub:'7 Year Old Girl',  jp:'七歳女の子', group:'mairi', gender:'girl' },
       { key:'mairi-3b', sub:'3 Year Old Boy',   jp:'三歳男の子', group:'mairi', gender:'boy' },
       { key:'mairi-5b', sub:'5 Year Old Boy',   jp:'五歳男の子', group:'mairi', gender:'boy' },
-      { key:'mama',         sub:'For Mama', jp:'ママの着物',   group:'parents', gender:'' },
-      { key:'papa',         sub:'For Papa', jp:'パパの着物',   group:'parents', gender:'' },
+      { key:'mama',         sub:'For Mama', jp:'ママ着物',     group:'parents', gender:'' },
+      { key:'papa',         sub:'For Papa', jp:'パパ着物',     group:'parents', gender:'' },
       { key:'parents-look', sub:'Styling',                jp:'着用イメージ', group:'parents', gender:'' }
     ];
     // 大人着物（ママの着物・着用イメージ）は nr. だけ（2026-11-17 大輔さん）
