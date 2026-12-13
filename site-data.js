@@ -4559,6 +4559,24 @@ window.SITE_DATA = {
             "category": "3y-girl"
           },
           {
+            "file": "kimono-3yo-girl-studio-et-hashima-09.jpg",
+            "name": "三歳女の子 09",
+            "desc": "",
+            "category": "3y-girl"
+          },
+          {
+            "file": "kimono-3yo-girl-studio-et-hashima-10.jpg",
+            "name": "三歳女の子 10",
+            "desc": "",
+            "category": "3y-girl"
+          },
+          {
+            "file": "kimono-3yo-girl-studio-et-hashima-11.jpg",
+            "name": "三歳女の子 11",
+            "desc": "",
+            "category": "3y-girl"
+          },
+          {
             "file": "kimono-7yo-girl-studio-et-hashima-01.jpg",
             "name": "七歳女の子 01",
             "desc": "",
