@@ -4511,9 +4511,28 @@ window.SITE_DATA = {
         "body": "和裁士によるオートクチュールの、一点ものの着物を仕立てています。\n花飾りのヘアアレンジも含めたトータルコーディネートをご提供します。",
         "items": [
           {
+            "file": "kimono-3yo-girl-studio-et-hashima-09.jpg",
+            "name": "三歳女の子 09",
+            "desc": "",
+            "category": "3y-girl"
+          },
+          {
+            "file": "kimono-3yo-girl-studio-et-hashima-10.jpg",
+            "name": "三歳女の子 10",
+            "desc": "",
+            "category": "3y-girl"
+          },
+          {
+            "file": "kimono-3yo-girl-studio-et-hashima-11.jpg",
+            "name": "三歳女の子 11",
+            "desc": "",
+            "category": "3y-girl"
+          },
+          {
             "file": "kimono-3yo-girl-studio-et-hashima-01.jpg",
             "name": "三歳女の子 01",
             "desc": "",
+            "top": true,
             "category": "3y-girl"
           },
           {
@@ -4679,9 +4698,16 @@ window.SITE_DATA = {
             "category": "3y-boy"
           },
           {
+            "file": "kimono-5yo-boy-studio-et-hashima-05.jpg",
+            "name": "五歳男の子 05",
+            "desc": "",
+            "category": "5y-boy"
+          },
+          {
             "file": "kimono-5yo-boy-studio-et-hashima-01.jpg",
             "name": "五歳男の子 01",
             "desc": "",
+            "top": true,
             "category": "5y-boy"
           },
           {
