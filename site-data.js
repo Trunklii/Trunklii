@@ -4721,6 +4721,12 @@ window.SITE_DATA = {
             "category": "5y-boy"
           },
           {
+            "file": "kimono-5yo-boy-studio-et-hashima-05.jpg",
+            "name": "五歳男の子 05",
+            "desc": "",
+            "category": "5y-boy"
+          },
+          {
             "file": "kimono-10yo-boy-studio-et-hashima-01.jpg",
             "name": "十歳男の子 01",
             "desc": "",
