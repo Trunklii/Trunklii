@@ -472,21 +472,22 @@ body.sheet-open .qa-bot-toggle,body.sheet-open .float-book,body.sheet-open .to-t
 .hero-tagline{font-family:var(--display);font-weight:300;font-style:normal;font-size:clamp(.75rem,1.6vw,.95rem);letter-spacing:.12em;color:rgba(255,255,255,.65);margin-top:.9rem}
 .hero-dots{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);display:flex;gap:.55rem;z-index:2}
 /* イベントのフロートバナー（左下に浮かぶ。クリームの地にクリスマスカラー＝赤・緑・金） */
-.ev-float{position:fixed;right:1.25rem;bottom:calc(.5rem + var(--fab) + 1rem);z-index:160;width:min(340px,calc(100% - 2.5rem));opacity:0;transform:translateY(20px);transition:transform .45s var(--motion-ease) 1.05s,opacity .45s ease 1.05s}
+.ev-float{position:fixed;right:1.25rem;bottom:calc(1.3rem + var(--fab) + 1rem);z-index:160;width:min(400px,calc(100% - 2.5rem));opacity:0;transform:translateY(20px);transition:transform .45s var(--motion-ease) 1.05s,opacity .45s ease 1.05s}
 body.is-ready .ev-float{opacity:1;transform:translateY(0)}
 body.sheet-open .ev-float{opacity:0!important;pointer-events:none!important}
-.ev-float-link{position:relative;display:flex;align-items:center;gap:.7rem;padding:.45rem .55rem .45rem .45rem;background:#f8f3e6;color:#2b1d1a;text-decoration:none;border-radius:999px;border:1px solid #c9a64a;box-shadow:0 8px 24px rgba(17,16,16,.22);overflow:hidden;transition:transform .2s}
-.ev-float-link::before{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:repeating-linear-gradient(135deg,#b3262d 0 8px,#f8f3e6 8px 11px,#2e5e3e 11px 19px,#f8f3e6 19px 22px)}
+.ev-float-link{position:relative;display:flex;align-items:center;gap:.7rem;min-height:62px;padding:.45rem .55rem .45rem calc(104px - 1.3rem);background:#f8f3e6;color:#2b1d1a;text-decoration:none;border-radius:999px;border:1px solid #c9a64a;box-shadow:0 8px 24px rgba(17,16,16,.22);transition:transform .2s}
+.ev-float-bg{position:absolute;inset:0;border-radius:inherit;overflow:hidden;pointer-events:none}
+.ev-float-bg::before{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:repeating-linear-gradient(135deg,#b3262d 0 8px,#f8f3e6 8px 11px,#2e5e3e 11px 19px,#f8f3e6 19px 22px)}
 .ev-float-link:hover{transform:translateY(-2px)}
-.ev-float-img{flex:none;width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 30%;border:2px solid #b3262d}
+.ev-float-img{position:absolute;left:-2.4rem;bottom:-1rem;width:104px;height:104px;border-radius:50%;object-fit:cover;border:1px solid #b3262d;background:#f8f3e6;box-shadow:0 6px 16px rgba(17,16,16,.25)}
 .ev-float-txt{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25}
 .ev-float-eye{font-family:var(--sans);font-size:.55rem;letter-spacing:.2em;color:#2e5e3e;text-transform:uppercase;font-weight:500}
 .ev-float-ttl{font-family:var(--display);font-size:1.2rem;color:#b3262d;letter-spacing:.02em}
-.ev-float-date{font-family:var(--sans);font-size:.68rem;letter-spacing:.04em}
+.ev-float-date{font-family:var(--sans);font-size:.68rem;letter-spacing:.04em;white-space:nowrap}
 .ev-float-cta{flex:none;font-family:var(--sans);font-size:.7rem;letter-spacing:.1em;background:#b3262d;color:#f8f3e6;padding:.5rem .85rem;border-radius:999px;margin-bottom:2px}
 .ev-float-link:hover .ev-float-cta{background:#2e5e3e}
 .ev-float-close{position:absolute;top:-.55rem;right:-.35rem;width:22px;height:22px;border-radius:50%;border:1px solid #c9a64a;background:#f8f3e6;color:#2b1d1a;font-size:.62rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px rgba(17,16,16,.18)}
-@media (max-width:960px){.ev-float{right:auto;left:.75rem;bottom:calc(.5rem + 40px + .5rem + env(safe-area-inset-bottom,0px));width:calc(100% - .75rem - var(--fab) - 2.25rem)}.ev-float-eye{display:none}.ev-float-img{width:44px;height:44px}.ev-float-ttl{font-size:1.05rem}.ev-dw{display:none}.ev-float-date{white-space:nowrap}}
+@media (max-width:960px){.ev-float{right:auto;left:1.6rem;bottom:calc(1.3rem + 40px + .5rem + env(safe-area-inset-bottom,0px));width:calc(100% - 1.6rem - var(--fab) - 2.25rem)}.ev-float-eye{display:none}.ev-float-link{padding-left:calc(88px - .7rem);min-height:56px}.ev-float-img{width:88px;height:88px;left:-1.4rem;bottom:-.8rem}.ev-float-ttl{font-size:1.05rem}.ev-dw{display:none}.ev-float-date{white-space:nowrap}}
 .hero-dot{width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.3);cursor:pointer;transition:background .3s}
 .hero-dot.active{background:#fff}
 
@@ -1527,7 +1528,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
      画面の左下に浮かべてスクロールしても付いてくる。×で閉じる（このタブの間は出さない）。12/25 16:00 を過ぎたら出さない -->
 <div class="ev-float" id="ev-float" data-until="2026-12-25T17:00:00+09:00">
   <a class="ev-float-link" href="https://reserve.trunklii.com/reserve/nrod?utm_source=hp&amp;utm_medium=banner&amp;utm_campaign=snowy_202612" target="_blank" rel="noopener">
-    <img class="ev-float-img" src="event/snowy-day-2026-thumb.webp" width="270" height="480" alt=""/>
+    <span class="ev-float-bg" aria-hidden="true"></span>
+    <img class="ev-float-img" src="event/snowy-day-2026-face.webp" width="240" height="240" alt=""/>
     <span class="ev-float-txt">
       <span class="ev-float-eye">Christmas Event</span>
       <span class="ev-float-ttl">Snowy day</span>
