@@ -471,6 +471,16 @@ body.sheet-open .qa-bot-toggle,body.sheet-open .float-book,body.sheet-open .to-t
 .hero-logo{width:min(66vw,360px);height:auto;display:block;margin:.2rem auto 0;filter:drop-shadow(0 3px 18px rgba(0,0,0,.5))}
 .hero-tagline{font-family:var(--display);font-weight:300;font-style:normal;font-size:clamp(.75rem,1.6vw,.95rem);letter-spacing:.12em;color:rgba(255,255,255,.65);margin-top:.9rem}
 .hero-dots{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);display:flex;gap:.55rem;z-index:2}
+/* イベントのバナー（ヒーローの右上。スマホは上いっぱい） */
+.ev-banner{position:absolute;top:clamp(1rem,3vw,2rem);right:clamp(1rem,3vw,2rem);z-index:3;display:flex;align-items:stretch;gap:0;width:min(360px,calc(100% - 2rem));background:var(--pal-wine);color:#f0ead8;text-decoration:none;border-radius:6px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.28);transition:transform .2s}
+.ev-banner:hover{transform:translateY(-2px)}
+.ev-banner-img{flex:none;width:92px;height:auto;aspect-ratio:9/16;object-fit:cover;display:block}
+.ev-banner-txt{display:flex;flex-direction:column;justify-content:center;gap:.25rem;padding:.8rem 1rem}
+.ev-banner-eye{font-family:var(--sans);font-size:.62rem;letter-spacing:.22em;opacity:.75;text-transform:uppercase}
+.ev-banner-ttl{font-family:var(--display);font-size:1.6rem;line-height:1.1;letter-spacing:.02em}
+.ev-banner-date{font-family:var(--sans);font-size:.8rem;letter-spacing:.06em}
+.ev-banner-cta{margin-top:.3rem;font-family:var(--sans);font-size:.78rem;letter-spacing:.1em;border-bottom:1px solid rgba(240,234,216,.6);align-self:flex-start;padding-bottom:1px}
+@media (max-width:640px){.ev-banner{left:1rem;right:1rem;width:auto}.ev-banner-img{width:76px}.ev-banner-ttl{font-size:1.35rem}}
 .hero-dot{width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.3);cursor:pointer;transition:background .3s}
 .hero-dot.active{background:#fff}
 
@@ -1506,6 +1516,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="hero-tagline" id="hero-tagline"></div>
   </div>
   <div class="hero-dots" id="hero-dots"></div>
+  <!-- イベントのバナー（2026-12-21 大輔さん「HPのトップページにバナーで予約ページに飛べるようにして」）。12/25 16:00 を過ぎたら下のスクリプトで隠す -->
+  <a class="ev-banner" id="ev-banner" data-until="2026-12-25T16:00:00+09:00" href="https://reserve.trunklii.com/reserve/nrod?utm_source=hp&amp;utm_medium=banner&amp;utm_campaign=snowy_202612" target="_blank" rel="noopener">
+    <img class="ev-banner-img" src="event/snowy-day-2026-thumb.webp" width="270" height="480" alt="Snowy day"/>
+    <span class="ev-banner-txt">
+      <span class="ev-banner-eye">Christmas Event</span>
+      <span class="ev-banner-ttl">Snowy day</span>
+      <span class="ev-banner-date">12/24（木）・12/25（金）</span>
+      <span class="ev-banner-cta">ご予約はこちら<span aria-hidden="true"> →</span></span>
+    </span>
+  </a>
+  <script>(function(){var b=document.getElementById('ev-banner');if(b&&Date.now()>Date.parse(b.dataset.until))b.remove();})();</script>
 </section>
 
 <!-- ABOUT 01 -->
